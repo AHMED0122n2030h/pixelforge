@@ -1,5 +1,5 @@
 import { reduced, coarse, state, $ } from './core.js';
-import { initSmoothScroll, playIntro, heroIn, titleReveals, scrollMotion, trackSections } from './motion.js';
+import { initSmoothScroll, playIntro, heroIn, titleReveals, scrollMotion, trackSections, headOverPlayground } from './motion.js';
 import { initNavigation } from './navigation.js';
 import { initPortfolio } from './portfolio.js';
 import { initCursor, trackPointer, initMagnetic, initFooter, bindPlayground, initForm } from './interactions.js';
@@ -21,6 +21,7 @@ function boot() {
   titleReveals();
   scrollMotion();
   trackSections();
+  headOverPlayground();
   initMagnetic();
 
   // intro starts immediately; 3D waits for it so the opening stays smooth

@@ -139,8 +139,8 @@ export function initHero(canvas) {
     renderer.setSize(w, h, false); cam.aspect = w / h;
     const portrait = w / h < 0.9;
     cam.position.z = portrait ? 12.5 : 11;
-    root.scale.setScalar(portrait ? 0.7 : (w < 1100 ? 0.9 : 0.96));
-    root.position.set(portrait ? 0 : Math.min(3.5, w / 410), portrait ? -1.85 : 0.55, 0);
+    root.scale.setScalar(portrait ? 0.66 : (w < 1100 ? 0.9 : 0.96));
+    root.position.set(portrait ? 0 : Math.min(3.5, w / 410), portrait ? -1.2 : 0.55, 0);
     cam.updateProjectionMatrix();
     draw(0);
   }
@@ -249,7 +249,7 @@ void main(){ vec3 c = mix(vec3(0.94,0.94,0.92), vec3(0.85,1.0,0.0), vC); gl_Frag
   function resize() {
     const r = canvas.getBoundingClientRect(); w = Math.max(1, r.width); h = Math.max(1, r.height);
     renderer.setSize(w, h, false); cam.aspect = w / h; cam.position.z = w / h < 0.8 ? 12 : 9; cam.updateProjectionMatrix();
-    holder.position.set(w / h < 0.8 ? 0 : 1.6, w / h < 0.8 ? -0.2 : 0, 0);
+    const pt_ = w / h < 0.8; holder.position.set(pt_ ? 0 : 1.6, pt_ ? -1.5 : -0.3, 0); holder.scale.setScalar(pt_ ? 0.8 : 1);
     renderer.render(scene, cam);
   }
   function local(ev) { const r = canvas.getBoundingClientRect(); pt.x = ((ev.clientX - r.left) / r.width) * 2 - 1; pt.y = -(((ev.clientY - r.top) / r.height) * 2 - 1); }

@@ -158,3 +158,9 @@ export function trackSections() {
   const map = { hero: 'INDEX', work: 'WORK', services: 'SERVICES', playground: 'SERVICES', process: 'STUDIO', studio: 'STUDIO', metrics: 'STUDIO', contact: 'CONTACT' };
   $$('main section[id]').forEach((s) => ScrollTrigger.create({ trigger: s, start: 'top 50%', end: 'bottom 50%', onToggle: (self) => { if (!self.isActive) return; links.forEach((a) => a.classList.toggle('is-active', a.textContent.trim() === map[s.id])); } }));
 }
+
+/* header turns solid over the playground so nav stays legible over the particle field */
+export function headOverPlayground() {
+  const head = $('#head');
+  ScrollTrigger.create({ trigger: '#playground', start: 'top 56px', end: 'bottom 56px', onToggle: (s) => head.classList.toggle('is-solid', s.isActive) });
+}
