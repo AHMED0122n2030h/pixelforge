@@ -1,0 +1,25 @@
+@font-face{font-family:"Anton";src:url("../assets/fonts/anton-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../assets/fonts/space-grotesk-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../assets/fonts/space-grotesk-latin-500-normal.woff2") format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("../assets/fonts/space-grotesk-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("../assets/fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url("../assets/fonts/jetbrains-mono-latin-700-normal.woff2") format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --carbon:#101010;--chalk:#F1F0EA;--orange:#FF5A1F;--silver:#BFC1C3;--acid:#D9FF00;
+  --f-display:"Anton","Impact","Arial Narrow",sans-serif;
+  --f-sans:"Space Grotesk","Helvetica Neue",Arial,sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --pad:clamp(18px,3.2vw,48px);
+  --ease:cubic-bezier(.77,0,.18,1);
+}
+html{font-family:var(--f-sans);color:var(--chalk);background:var(--carbon);-webkit-text-size-adjust:100%}
+body{font-size:16px;line-height:1.5;font-weight:400}
+.display{font-family:var(--f-display);font-weight:400;text-transform:uppercase;line-height:.88;letter-spacing:-.005em}
+.micro{font-family:var(--f-mono);font-size:11px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase;font-weight:400}
+.micro b{font-weight:700}
+em{font-style:normal}
+.split .ch{display:inline-block;will-change:transform}
+.split .ln{display:block;overflow:hidden}
+.mask{display:block;overflow:hidden;padding-bottom:.06em}
+.mask>span{display:block}
